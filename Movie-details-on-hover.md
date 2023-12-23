@@ -1,5 +1,3 @@
-# Display movie details on hover
-
 ## Objective
 
 When user hovers over a text, that resembles a movie name, e.g. a torrent file name, we want to fetch and show details
